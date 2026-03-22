@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>For Felix Yongbok Lee favicon</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f1e8" />
+      <stop offset="100%" stop-color="#ebe3d6" />
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c4b33" />
+      <stop offset="100%" stop-color="#223131" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)" />
+  <rect x="5" y="5" width="54" height="54" rx="14" fill="none" stroke="url(#stroke)" stroke-width="1.5" opacity="0.35" />
+  <path d="M21 19h23v5H27v8h14v5H27v13h-6V19Z" fill="#1a1713" />
+  <circle cx="46" cy="46" r="5" fill="#7c4b33" opacity="0.88" />
+</svg>

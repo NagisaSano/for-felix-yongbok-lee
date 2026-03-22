@@ -1,46 +1,55 @@
 # For Felix Yongbok Lee
 
-Un repo-hommage pense pour Felix Yongbok Lee, non pas comme un fan-site, mais comme un geste de respect humain.
+A public tribute repository for Felix Yongbok Lee, built not as a fan site, but as a human gesture of respect.
 
-Ce projet part d'une idee simple : certaines personnes laissent plus qu'une performance. Elles laissent une maniere d'etre au monde. De la douceur. De la tenue. De l'effort. Une forme de grace qui ne cherche pas a posseder l'attention, mais a la meriter.
+This project begins with a simple idea: some people leave more than a performance behind. They leave a way of being in the world. A kind of gentleness. Discipline. Effort. A form of grace that does not try to seize attention, but to deserve it.
 
-Ce depot existe pour tenir cette idee proprement.
+This repository exists to hold that idea carefully.
 
-## Intention
+## Intent
 
-Ce repo essaie de faire trois choses :
+This repo tries to do three things:
 
-- honorer une presence sans la confisquer ;
-- parler de qualites humaines plutot que d'image ;
-- rester sobre, lisible et non intrusif.
+- honor a presence without trying to possess it;
+- speak about human qualities rather than public image;
+- remain quiet, readable, and non-intrusive.
 
-## Ce que ce repo est
+## What This Repo Is
 
-- un hommage editorial et visuel ;
-- une page statique simple a ouvrir localement ;
-- un texte qui choisit la retenue au lieu du bruit.
+- an editorial and visual tribute;
+- a static site that can be opened locally or through GitHub Pages;
+- a text that chooses restraint over noise.
 
-## Ce que ce repo refuse
+## What This Repo Refuses
 
-- le sensationnalisme ;
-- l'appropriation de l'intime ;
-- la confusion entre admiration et possession ;
-- l'idee qu'un etre humain puisse etre resume a une image publique.
+- sensationalism;
+- appropriation of the intimate;
+- the confusion of admiration with ownership;
+- the idea that a human being can be reduced to a public image.
 
 ## Structure
 
-- `README.md` : intention et cadre du projet
-- `index.html` : page hommage
-- `styles.css` : direction visuelle
+- `README.md`: project intent and framing
+- `index.html`: tribute page
+- `styles.css`: visual direction
+- `assets/favicon.svg`: site icon
+- `assets/og-card.svg`: social preview artwork source
+- `assets/og-card.png`: social preview image for link cards
 
-## Ouvrir le projet
+## Live Site
 
-Ouvre `index.html` dans un navigateur.
+The site is published at:
+
+<https://nagisasano.github.io/for-felix-yongbok-lee/>
+
+## Open Locally
+
+Open `index.html` in a browser.
 
 ## Note
 
-Ce projet n'est pas officiel, n'est pas commercial, et n'essaie pas de parler a la place de Felix Yongbok Lee.
+This project is unofficial, non-commercial, and does not try to speak on behalf of Felix Yongbok Lee.
 
-Il essaie seulement de dire ceci, proprement :
+It is only trying to say one thing, clearly:
 
-on peut admirer quelqu'un sans le reduire.
+you can admire someone without reducing them.
